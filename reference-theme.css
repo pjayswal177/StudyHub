@@ -1,0 +1,78 @@
+/* Molecule-inspired dark LMS layer */
+body:not(.light-mode){
+  --paper:#0b0b0f;
+  --white:#14151c;
+  --ink:#f3f5f9;
+  --muted:#9ca3b2;
+  --line:rgba(148,163,184,.18);
+  background:
+    radial-gradient(circle at 78% 8%, rgba(56,189,248,.14), transparent 28%),
+    radial-gradient(circle at 16% 26%, rgba(124,58,237,.12), transparent 30%),
+    #0b0b0f;
+  color:var(--ink);
+}
+body:not(.light-mode) .main,
+body:not(.light-mode) .topbar{background:transparent;color:var(--ink)}
+body:not(.light-mode) .topbar{border-color:var(--line)}
+body:not(.light-mode) .crumb,
+body:not(.light-mode) .crumb strong{color:#cbd5e1}
+body:not(.light-mode) .dashboard-card,
+body:not(.light-mode) .studyhub-header,
+body:not(.light-mode) .welcome-panel,
+body:not(.light-mode) .stat-card,
+body:not(.light-mode) .material-card,
+body:not(.light-mode) .project-card,
+body:not(.light-mode) .viva-card,
+body:not(.light-mode) .profile-card,
+body:not(.light-mode) .panel,
+body:not(.light-mode) .paper-row,
+body:not(.light-mode) .notice,
+body:not(.light-mode) .feed-card,
+body:not(.light-mode) .group-card,
+body:not(.light-mode) .library-card{
+  background:rgba(20,21,28,.78);
+  border-color:var(--line);
+  box-shadow:0 20px 48px -30px rgba(0,0,0,.72);
+  color:var(--ink);
+}
+body:not(.light-mode) .studyhub-header{backdrop-filter:blur(18px)}
+body:not(.light-mode) .welcome-panel{background:linear-gradient(135deg,rgba(37,99,235,.24),rgba(124,58,237,.24))}
+body:not(.light-mode) .welcome-panel p,
+body:not(.light-mode) .dashboard-card p,
+body:not(.light-mode) .stat-card small,
+body:not(.light-mode) .project-row,
+body:not(.light-mode) .mini-resource-item small{color:var(--muted)}
+body:not(.light-mode) .secondary-btn,
+body:not(.light-mode) .link-btn,
+body:not(.light-mode) .outline-button{border-color:rgba(56,189,248,.32);color:#8edcff;background:rgba(56,189,248,.07)}
+body:not(.light-mode) .search-box,
+body:not(.light-mode) select,
+body:not(.light-mode) .search-trigger{background:rgba(15,23,42,.72);border-color:var(--line);color:#cbd5e1}
+.customizer-panel{top:112px !important;z-index:60}
+body:not(.light-mode) .customizer-panel{background:rgba(10,12,20,.96);border-color:rgba(99,102,241,.42);box-shadow:0 24px 80px rgba(0,0,0,.6);backdrop-filter:blur(24px)}
+:root{--study-accent:#22d3ee}
+.brand{color:#f8fafc!important}
+.brand b{background:linear-gradient(135deg,#22d3ee,#6366f1)!important;color:#08111f!important;box-shadow:0 8px 22px rgba(34,211,238,.24)}
+.brand-study{color:var(--study-accent)!important}
+.brand-hub{color:#e2e8f0!important}
+.light-mode .brand{color:#16202a!important}
+.light-mode .brand-hub{color:#16202a!important}
+.nav-link:hover,
+.nav-link.active{background:linear-gradient(135deg,#dff7ff,#e8e4ff)!important;color:#172033!important;box-shadow:0 5px 16px rgba(56,189,248,.16)!important}
+.nav-link.active span,
+.nav-link:hover span{color:#172033!important}
+body:not(.light-mode) .nav-link:hover,
+body:not(.light-mode) .nav-link.active{background:linear-gradient(135deg,rgba(34,211,238,.22),rgba(99,102,241,.24))!important;color:#f8fafc!important;border-color:rgba(56,189,248,.28)!important;box-shadow:0 5px 18px rgba(34,211,238,.12)!important}
+body:not(.light-mode) .nav-link.active span,
+body:not(.light-mode) .nav-link:hover span{color:#f8fafc!important}
+.top-nav-link.active{background:linear-gradient(135deg,#22d3ee,#6366f1)!important;color:#07111d!important}
+.random-theme-button{width:100%;margin:0 0 12px;padding:9px 12px;border:1px solid rgba(56,189,248,.34);border-radius:9px;background:rgba(56,189,248,.08);color:#8edcff;font:600 12px 'DM Sans',sans-serif;cursor:pointer}
+.random-theme-button:hover{background:rgba(56,189,248,.16)}
+.customize-settings-trigger{top:64px;background:#24262f;color:#f5f7fb;box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.customize-settings-trigger:hover{background:#30333e}
+.ai-bot-trigger{top:18px;z-index:70;background:linear-gradient(110deg,#7567ff,#35c8f5);color:#07111d}
+.customize-settings-trigger{z-index:70}
+@media(max-width:520px){
+  .customize-trigger{right:12px;padding:9px 13px;font-size:11px}
+  .customize-settings-trigger{top:62px}
+}
